@@ -38,3 +38,18 @@ const io = new IntersectionObserver((entries) => {
   entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
 }, { threshold: 0.2 });
 document.querySelectorAll('.reveal').forEach(el => io.observe(el));
+
+// Pasarelas de proyectos destacados
+document.querySelectorAll('.gallery').forEach(g => {
+  const track = g.querySelector('.track');
+  const move = (dir) => {
+    const w = track.clientWidth;
+    const atEnd = track.scrollLeft + w >= track.scrollWidth - 5;
+    const atStart = track.scrollLeft <= 5;
+    if (dir > 0 && atEnd) track.scrollTo({ left: 0, behavior: 'smooth' });
+    else if (dir < 0 && atStart) track.scrollTo({ left: track.scrollWidth, behavior: 'smooth' });
+    else track.scrollBy({ left: dir * w, behavior: 'smooth' });
+  };
+  g.querySelector('.g-next').onclick = () => move(1);
+  g.querySelector('.g-prev').onclick = () => move(-1);
+});

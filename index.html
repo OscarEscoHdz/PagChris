@@ -1,68 +1,149 @@
 <!DOCTYPE html>
 <html lang="es">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Arq. Nombre Apellido | Portafolio</title>
-<link rel="stylesheet" href="Style.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Arq. Nombre Apellido | Portafolio</title>
+  <link rel="stylesheet" href="Style.css">
 </head>
+
 <body>
 
-<button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
-<div class="overlay" id="overlay"></div>
+  <button class="menu-btn" id="menuBtn" aria-label="Abrir menú">☰</button>
+  <div class="overlay" id="overlay"></div>
 
-<!-- MENÚ LATERAL: edita tus datos aquí -->
-<aside class="drawer" id="drawer">
-  <button class="close-btn" id="closeBtn" aria-label="Cerrar">✕</button>
-  <img class="avatar" src="img/perfil.jpg" alt="Foto del arquitecto" onerror="this.style.background='#444'">
-  <h2>Arq. Christian Ivan Valdivia Lopez</h2>
-  <ul>
-    <li><span>Cédula</span> 000-0000000-0</li>
-    <li><span>Celular</span> <a href="tel:+10000000000">+1 000 000 0000</a></li>
-    <li><span>Correo</span> <a href="mailto:correo@ejemplo.com">correo@ejemplo.com</a></li>
-    <li><span>Universidad de egreso</span> Universidad Autonoma Metropolitana</li>
-  </ul>
-</aside>
+  <!-- MENÚ LATERAL: edita tus datos aquí -->
+  <aside class="drawer" id="drawer">
+    <button class="close-btn" id="closeBtn" aria-label="Cerrar">✕</button>
+    <img class="avatar" src="img/perfil.jpg" alt="Foto del arquitecto" onerror="this.style.background='#444'">
+    <h2>Arq. Christian Ivan Valdivia Lopez</h2>
+    <ul>
+      <li><span>Cédula</span> 000-0000000-0</li>
+      <li><span>Celular</span> <a href="tel:+10000000000"> 55 40160301</a></li>
+      <li><span>Correo</span> <a href="mailto:correo@ejemplo.com">Christianvald99@gmail.com</a></li>
+      <li><span>Universidad de egreso</span> Universidad Autonoma Metropolitana</li>
+    </ul>
+  </aside>
 
-<!-- SLIDER -->
-<header class="hero" id="hero">
-  <div class="slide active" style="--img:url(img/proyecto1.jpg)"><p>Casa Los Pinos</p></div>
-  <div class="slide" style="--img:url(img/proyecto2.jpg)"><p>Edificio Central</p></div>
-  <div class="slide" style="--img:url(img/proyecto3.jpg)"><p>Villa del Lago</p></div>
-  <button class="arrow prev" aria-label="Anterior">‹</button>
-  <button class="arrow next" aria-label="Siguiente">›</button>
-  <div class="dots"></div>
-  <div class="scroll-hint">Desliza ↓</div>
-</header>
+  <!-- SLIDER -->
+  <header class="hero" id="hero">
+    <div class="slide active" style="--img:url(img/terraza/1.jpg)">
+      <p>Terraza de vivienda en Las palmas, Morelos</p>
+    </div>
+    <div class="slide" style="--img:url(img/casaTempiluli/1.jpg)">
+      <p>Casa Tempiluli</p>
+    </div>
+    <div class="slide" style="--img:url(img/proyecto3.jpg)">
+      <p>Modelo 3D de complejo deportivo</p>
+    </div>
+    <button class="arrow prev" aria-label="Anterior">‹</button>
+    <button class="arrow next" aria-label="Siguiente">›</button>
+    <div class="dots"></div>
+    <div class="scroll-hint">Desliza ↓</div>
+  </header>
 
-<!-- DESTACADOS -->
-<main>
-  <section class="intro reveal">
-    <h1>Arq. Nombre Apellido</h1>
-    <p>Breve descripción profesional: enfoque, años de experiencia y tipo de proyectos.</p>
-  </section>
+  <!-- DESTACADOS -->
+  <main>
+    <section class="intro reveal">
+      <h1>Arq. Christian Ivan Valdivia Lopez</h1>
+      <p>Arquitecto con 3 años de experiencia orientado al desarrollo de proyectos ejecutivos y documentación técnica,
+        con experiencia en la
+        elaboración y modificación de planos arquitectónicos, planos de acabados, detalles constructivos y planos
+        estructurales en software CAD,
+        aplicando metodologías para el control de versiones en planos y documentos. Así mismo llevando a cabo
+        supervisión de trabajos de obra
+        negra/gris y seguimiento de procesos constructivos. Busco fortalecer mis habilidades entre la etapa de diseño
+        arquitectónico, la
+        documentación técnica y la ejecución en campo. Me caracterizo por mi atención al detalle, responsabilidad,
+        capacidad de aprendizaje
+        y compromiso con la calidad de los entregables.
+        .</p>
+    </section>
 
-  <section class="featured">
-    <h2 class="reveal">Proyectos destacados</h2>
+    <section class="featured">
+      <h2 class="reveal">Proyectos destacados</h2>
 
-    <article class="project reveal from-left">
-      <div class="img" style="--img:url(img/destacado1.jpg)"></div>
-      <div class="text"><h3>Casa Los Pinos</h3><p>Ubicación · Año · Descripción corta del proyecto.</p></div>
-    </article>
+      <article class="project reveal from-left">
+        <div class="img gallery">
+          <div class="track">
+            <img src="img/terraza/1.jpg" alt="Terraza, vista 1">
+            <img src="img/terraza/2.jpg" alt="Terraza, vista 2">
+            <img src="img/terraza/3.jpg" alt="Terraza, vista 3">
+            <img src="img/terraza/4.jpg" alt="Terraza, vista 4">
+            <img src="img/terraza/5.jpg" alt="Terraza, vista 5">
+            <img src="img/terraza/6.jpg" alt="Terraza, vista 6">
+          </div>
+          <button class="g-btn g-prev" aria-label="Anterior">‹</button>
+          <button class="g-btn g-next" aria-label="Siguiente">›</button>
+        </div>
+        <div class="text">
+          <h3>Terraza de vivienda en Las palmas</h3>
+          <p>Morelos · 2025 · La propuesta se compone de como lo son
+            ; cocina y área social, éste se emplaza sobre una losa cuya disposición a dos aguas requería
+            realizar una intervención perimetral de contención y posterior relleno con materiales ligeros.</p>
+        </div>
+      </article>
 
-    <article class="project reverse reveal from-right">
-      <div class="img" style="--img:url(img/destacado2.jpg)"></div>
-      <div class="text"><h3>Edificio Central</h3><p>Ubicación · Año · Descripción corta del proyecto.</p></div>
-    </article>
+      <article class="project reverse reveal from-right">
+        <div class="img gallery">
+          <div class="track">
+            <img src="img/casaTempiluli/1.jpg" alt="Casa Tempiluli, vista 1">
+            <img src="img/casaTempiluli/2.jpg" alt="Casa Tempiluli, vista 2">
+            <img src="img/casaTempiluli/3.jpg" alt="Casa Tempiluli, vista 3">
+            <img src="img/casaTempiluli/4.jpg" alt="Casa Tempiluli, vista 4">
+            <img src="img/casaTempiluli/5.jpg" alt="Casa Tempiluli, vista 5">
+            <img src="img/casaTempiluli/6.jpg" alt="Casa Tempiluli, vista 6">
+            <img src="img/casaTempiluli/7.jpg" alt="Casa Tempiluli, vista 7">
+            <img src="img/casaTempiluli/8.jpg" alt="Casa Tempiluli, vista 8">
+            <img src="img/casaTempiluli/9.jpg" alt="Casa Tempiluli, vista 9">
+            <img src="img/casaTempiluli/10.jpg" alt="Casa Tempiluli, vista 10">
+          </div>
+          <button class="g-btn g-prev" aria-label="Anterior">‹</button>
+          <button class="g-btn g-next" aria-label="Siguiente">›</button>
+        </div>
+        <div class="text">
+          <h3>Casa Tempiluli</h3>
+          <p>CDMX · 2025 · Proyecto de un nivel desarrollado en un predio
+            con dimenciones 8x15 metros para un matrimonio con dos hijos, la propuesta se desplanta sobre una
+            cimentación.
+            preexitente buscando aprovechar la orientación en los espacios sociales y preparando la vivienda para un
+            futuro crecimiento en plantas posteriores.</p>
+        </div>
+      </article>
 
-    <article class="project reveal from-left">
-      <div class="img" style="--img:url(img/destacado3.jpg)"></div>
-      <div class="text"><h3>Villa del Lago</h3><p>Ubicación · Año · Descripción corta del proyecto.</p></div>
-    </article>
-  </section>
-</main>
+      <article class="project reveal from-left">
+        <div class="img gallery">
+          <div class="track">
+            <img src="img/complejoDeportivo3D/1.jpg" alt="Complejo deportivo, vista 1">
+            <img src="img/complejoDeportivo3D/2.jpg" alt="Complejo deportivo, vista 2">
+            <img src="img/complejoDeportivo3D/3.jpg" alt="Complejo deportivo, vista 3">
+            <img src="img/complejoDeportivo3D/4.jpg" alt="Complejo deportivo, vista 4">
+            <img src="img/complejoDeportivo3D/5.jpg" alt="Complejo deportivo, vista 5">
+            <img src="img/complejoDeportivo3D/6.jpg" alt="Complejo deportivo, vista 6">
+            <img src="img/complejoDeportivo3D/7.jpg" alt="Complejo deportivo, vista 7">
+            <img src="img/complejoDeportivo3D/8.jpg" alt="Complejo deportivo, vista 8">
+            <img src="img/complejoDeportivo3D/9.jpg" alt="Complejo deportivo, vista 9">
+            <img src="img/complejoDeportivo3D/10.jpg" alt="Complejo deportivo, vista 10">
+            <img src="img/complejoDeportivo3D/11.jpg" alt="Complejo deportivo, vista 11">
+          </div>
+          <button class="g-btn g-prev" aria-label="Anterior">‹</button>
+          <button class="g-btn g-next" aria-label="Siguiente">›</button>
+        </div>
+        <div class="text">
+          <h3>Modelo 3D de complejo deportivo</h3>
+          <p>Lindavista CDMX Norte · 2025 · Modelo 3D de un complejo deportivo pádel, dicho proyecto busca
+            recuperar el terreno en desuso cuya actividad previoa consistia en los juegos de frontón, del cual;
+            queda como remanente el gran muro, a su vez la casa preexiste y sus alrededores se adaptarán para
+            contener un programa arquitectónico orientado a souvenirs y servicios para los visitantes. (Créditos
+            de la propuesta arquitectónica: Arq. Iñaki Solana Cid).</p>
+        </div>
+      </article>
+    </section>
+  </main>
 
-<footer>© 2026 Arq. Christian Ivan Valdivia Lopez</footer>
-<script src="Script.js"></script>
+  <footer>© 2026 Arq. Christian Ivan Valdivia Lopez</footer>
+  <script src="Script.js"></script>
 </body>
+
 </html>
